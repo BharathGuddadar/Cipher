@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>CipherVault</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>CipherVault</h1>
+
+        <select id="encryptionType">
+            <option value="shift">HackEncrypt1</option>
+            <option value="case">HackEncrypt2</option>
+        </select>
+
+        <input type="number" id="shift" value="3" placeholder="Shift Value" />
+
+        <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+        <div class="buttons">
+            <button onclick="encryptText()">Encrypt</button>
+            <button onclick="decryptText()">Decrypt</button>
+        </div>
+
+        <textarea id="outputText" placeholder="Output..." readonly></textarea>
+        <button class="copy-btn" onclick="copyText()">Copy Output</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
